@@ -1,0 +1,167 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+h2{
+    font-family:monospace;
+    font-size:xx-large;
+}
+
+/* FULL BACKGROUND IMAGE */
+.login-page {
+  height: 100vh;
+  width: 100%;
+  background: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d")
+    no-repeat center center/cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* DARK OVERLAY FOR READABILITY */
+.login-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+/* LOGIN CARD */
+.login-card {
+  position: relative;
+  width: 340px;
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  border-radius: 16px;
+
+  box-shadow: 0 0 30px rgba(0,255,136,0.15);
+
+  animation: floatCard 1s ease-out;
+}
+
+/* ANIMATION */
+@keyframes floatCard {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TITLE */
+.login-card h2 {
+  color: #00ff88;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* INPUTS */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+
+  background: transparent;
+  border: 1px solid #1f3b2c;
+  border-radius: 8px;
+
+  color: white;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #00ff88;
+  box-shadow: 0 0 10px rgba(0,255,136,0.2);
+}
+
+/* BUTTON */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  font-family: monospace;
+  background: transparent;
+  border: 1px solid #00ff88;
+  color: #00ff88;
+
+  font-weight: bold;
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #149157;
+  color: #050805;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,255,136,0.2);
+}
+.success-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 10;
+  animation: fadeIn 0.3s ease-in;
+}
+
+/* CHECKMARK CIRCLE */
+.checkmark {
+  font-size: 60px;
+  color: #00ff88;
+
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid #00ff88;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  animation: pop 0.4s ease-out;
+}
+
+/* TEXT */
+.success-overlay p {
+  color: #00ff88;
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ANIMATIONS */
+@keyframes pop {
+  0% {
+    transform: scale(0);
+  }
+  80% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

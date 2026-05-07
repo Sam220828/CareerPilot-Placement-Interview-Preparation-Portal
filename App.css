@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0a0f0a;
+  color: #d1d5db;
+}
+
+/* MAIN CONTAINER */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  color: #00ff88;
+  margin-bottom: 25px;
+}
+
+/* SEARCH BOX */
+.search {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background: transparent;
+  border: 1px solid #1f3b2c;
+  color: white;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search:focus {
+  border-color: #00ff88;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.form input {
+  flex: 1;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #1f3b2c;
+  color: white;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form input:focus {
+  border-color: #00ff88;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 14px;
+  background: transparent;
+  border: 1px solid #00ff88;
+  color: #00ff88;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: rgba(0, 255, 136, 0.08);
+}
+
+/* CARD */
+.card {
+  border: 1px solid #1f3b2c;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  background: transparent;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  border-color: #00ff88;
+  transform: translateY(-2px);
+}
+
+/* STATUS */
+.status {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 4px 10px;
+  border: 1px solid #00ff88;
+  border-radius: 20px;
+  font-size: 12px;
+  color: #00ff88;
+}
+
+/* STATUS BUTTONS */
+.statusBtns {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.statusBtns button {
+  font-size: 12px;
+  padding: 6px 10px;
+}
+
+/* DELETE BUTTON */
+.delete {
+  margin-top: 10px;
+  border-color: #ff4d4d;
+  color: #ff4d4d;
+}
+
+.delete:hover {
+  background: rgba(255, 77, 77, 0.08);
+}
+
+/* Q&A SECTION */
+.qaBox {
+  margin-top: 15px;
+  border-top: 1px solid #1f3b2c;
+  padding-top: 10px;
+}
+
+.qaBox input {
+  width: 48%;
+  margin: 5px 5px 5px 0;
+  padding: 8px;
+  background: transparent;
+  border: 1px solid #1f3b2c;
+  color: white;
+  border-radius: 6px;
+  outline: none;
+}
+
+.qaBox input:focus {
+  border-color: #00ff88;
+}
+
+/* Q&A LIST */
+.qaBox ul {
+  margin-top: 10px;
+  padding-left: 15px;
+}
+
+.qaBox li {
+  margin-bottom: 8px;
+  color: #cbd5e1;
+}
